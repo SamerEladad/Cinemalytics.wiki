@@ -20,4 +20,4 @@
 * decided to elimated tv-shows as a parameter since having a monetary factor makes more sense -> on tv show only the viewership counts can be measured and is therefore too inaccurate 
 
 ## 📝 Notes
-* Uzair might not make it to the presentation therefore Quy & Samer may need to present
+* Uzair might not make it to the sprint update therefore Quy & Samer may need to present
